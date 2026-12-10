@@ -1,0 +1,22 @@
+# Contacto Studio — Proyecto para Visual Studio Code
+
+## Archivos
+- `index.html`: estructura de la página.
+- `estilos.css`: diseño, colores y adaptación a pantallas.
+- `app.js`: buscador Openverse, mejora de texto y generación de imágenes.
+
+## Cómo abrirlo paso a paso
+1. Descarga y descomprime `Contacto_Studio_VSCode.zip`.
+2. Abre Visual Studio Code.
+3. Selecciona **Archivo > Abrir carpeta...**.
+4. Selecciona la carpeta `Contacto_Studio_VSCode`.
+5. Abre `index.html` para revisar la estructura.
+6. Abre `estilos.css` para modificar el diseño.
+7. Abre `app.js` para modificar la funcionalidad.
+8. Para probar la página, instala la extensión **Live Server** en Visual Studio Code.
+9. Haz clic derecho sobre `index.html` y elige **Open with Live Server**.
+
+## Importante
+La búsqueda usa la API pública de Openverse y la generación/mejora de texto usa servicios externos. Necesitas conexión a internet. Los servicios gratuitos pueden tener límites temporales. Si una función falla, revisa la conexión y la consola del navegador (F12 > Console).
+
+No abras `app.js` directamente en el navegador: abre `index.html` mediante Live Server.
